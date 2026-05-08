@@ -1,0 +1,22 @@
+[project]
+name = "minimax-mcp"
+version = "1.0.0"
+description = "MiniMax MCP Server — 额度查询 / 网页搜索 / 图片理解 / 图片生成"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "pillow>=10.0.0",
+]
+license = { text = "MIT" }
+authors = [{ name = "windhua" }]
+
+[project.scripts]
+minimax-mcp = "minimax_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/minimax_mcp"]
